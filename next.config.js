@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "standalone",
+
   images: {
     dangerouslyAllowSVG: true,
     remotePatterns: [
@@ -19,7 +21,7 @@ const nextConfig = {
         port: "",
       },
     ],
-    domains: ['cdn.jsdelivr.net'],
+    domains: ["cdn.jsdelivr.net"],
   },
 };
 
